@@ -1,0 +1,27 @@
+# =====================================================================
+#  OMEGA ALL-IN-ONE BOT  —  requirements.txt
+#  KataBump (Python) / Render / Koyeb / local  —  pip install -r requirements.txt
+# =====================================================================
+
+# --- Core Telegram framework (bot must have this) ---
+python-telegram-bot==21.11.1
+
+# --- HTTP client (all API calls) ---
+httpx>=0.27,<0.29
+
+# --- Userbot (Telethon) — TG account login + group /tg fallback ---
+telethon>=1.34,<2
+
+# --- Aadhaar PDF generator (front + back) ---
+reportlab>=4.0
+Pillow>=10.0
+
+# --- .env file support (token/keys .env se load) ---
+python-dotenv>=1.0
+
+# --- Local Telegram-data parquet fallback (DuckDB) ---
+# NOTE: 90MB parquet + DuckDB ko ~200MB RAM chahiye.
+#       KataBump FREE tier = 308MB RAM -> ye chalega, par agar memory
+#       tight lage to is line ko # kar do (bot API chain + userbot
+#       fallback se kaam karta rahega, koi crash nahi hoga).
+duckdb>=1.0
