@@ -1,6 +1,6 @@
 # =====================================================================
-#  OMEGA ALL-IN-ONE BOT  —  requirements.txt
-#  KataBump (Python) / Render / Koyeb / local  —  pip install -r requirements.txt
+#  OMEGA ALL-IN-ONE BOT — requirements.txt
+#  Railway / Render / Koyeb / local — pip install -r requirements.txt
 # =====================================================================
 
 # --- Core Telegram framework (bot must have this) ---
@@ -21,7 +21,6 @@ python-dotenv>=1.0
 
 # --- Local Telegram-data parquet fallback (DuckDB) ---
 # NOTE: 90MB parquet + DuckDB ko ~200MB RAM chahiye.
-#       KataBump FREE tier = 308MB RAM -> ye chalega, par agar memory
-#       tight lage to is line ko # kar do (bot API chain + userbot
-#       fallback se kaam karta rahega, koi crash nahi hoga).
-duckdb>=1.0
+#       Railway free tier pe memory tight ho sakti hai.
+#       Zaroorat ho to niche wali line uncomment kar dena.
+# duckdb>=1.0
